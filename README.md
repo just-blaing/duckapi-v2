@@ -1,8 +1,8 @@
 # 🦆 duckapi - duck.ai as an api
 
-unofficial openai and anthropic compatible api for [duck.ai](https://duck.ai). it drives a real chrome through playwright, types your prompt and sends the answer back as a normal `/v1` endpoint.
+unofficial openai and anthropic compatible api for [duck.ai](https://duck.ai). it drives a real chrome through playwright, types your prompt and sends the answer back as a normal `/v1` endpoint
 
-we keep fixing bugs and adding new stuff, see "what's new" below.
+i keep fixing bugs and adding new stuff, see "what's new" below
 
 !! this is not made by duck.ai or duckduckgo and it automates a consumer site, which their terms may not allow. duck.ai bans by ip and the ban is permanent (`418 ERR_BN_LIMIT`, no cooldown) !!
 
